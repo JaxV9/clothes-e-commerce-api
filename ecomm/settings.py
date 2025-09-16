@@ -80,8 +80,8 @@ WSGI_APPLICATION = 'ecomm.wsgi.application'
 DATABASES = {
     'default': dj_database_url.config(
         default=config('DATABASE_URL'),
-        conn_max_age=600,  # optionnel, pour garder les connexions persistantes
-        ssl_require=True   # nécessaire si la DB est distante
+        conn_max_age=600,
+        ssl_require=True
     )
 }
 
